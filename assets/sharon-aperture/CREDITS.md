@@ -16,7 +16,7 @@ The film shows the technologies used in Sharon’s projects. The logos appear on
 
 ## Film and book illustration
 
-The London pop-up theatre, clock mechanism, flight path, desk and book cover were built for this film. The waving hand derives from the licensed Microsoft Fluent artwork credited below. The C++ chip artwork was drawn for the film. [Standard C++ Foundation terms](https://isocpp.org/home/terms-of-use)
+The London pop-up theatre, clock mechanism, brass orrery, flight path, desk and book cover were built for this film. The waving hand derives from the licensed Microsoft Fluent artwork credited below. The C++ chip artwork was drawn for the film. [Standard C++ Foundation terms](https://isocpp.org/home/terms-of-use)
 
 ## Orbital Observatory imagery
 
@@ -26,7 +26,7 @@ The London pop-up theatre, clock mechanism, flight path, desk and book cover wer
 
 ## Oak tabletop
 
-**White Oak Veneer** by Jenelle van Heerden / Poly Haven. The original 2048 × 2048 color map is used on the film's modeled tabletop with a satin finish and fixed grain mapping. The source assets are CC0 1.0. [Asset and author](https://polyhaven.com/a/white_oak_veneer) · [Poly Haven asset license](https://polyhaven.com/license) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+**White Oak Veneer** by Jenelle van Heerden / Poly Haven. The original 2048 × 2048 color, roughness, and OpenGL normal maps are used on the film's modeled tabletop with a satin finish and fixed grain mapping. The source assets are CC0 1.0. [Asset and author](https://polyhaven.com/a/white_oak_veneer) · [Poly Haven asset license](https://polyhaven.com/license) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ## Microsoft Fluent waving hand
 
