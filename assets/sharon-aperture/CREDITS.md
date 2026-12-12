@@ -16,7 +16,7 @@ The film shows the technologies used in Sharon’s projects. The logos appear on
 
 ## Film and book illustration
 
-The London pop-up theatre, clock mechanism, brass orrery, flight path, desk and book cover were built for this film. The waving hand derives from the licensed Microsoft Fluent artwork credited below. The C++ chip artwork was drawn for the film. [Standard C++ Foundation terms](https://isocpp.org/home/terms-of-use)
+The brass compass, book cover, London theatre and steam railway, clockwork and orrery, flight and solar observatory, aurora and nebula were built for this film. The waving hand derives from the licensed Microsoft Fluent artwork credited below. The C++ chip artwork was drawn for the film. [Standard C++ Foundation terms](https://isocpp.org/home/terms-of-use)
 
 ## Orbital Observatory imagery
 
